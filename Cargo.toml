@@ -1,6 +1,6 @@
 [package]
 name = "atlas-105-caecilia"
-version = "0.3.0"
+version = "0.4.0"
 edition = "2024"
 license = "MIT"
 description = "Rust pipe organ with per-rank additive voices and 'living wind' pressure/tremulant modeling"
