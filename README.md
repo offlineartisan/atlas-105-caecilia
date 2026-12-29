@@ -1,10 +1,16 @@
 # atlas-105-caecilia
 
-Rust pipe organ with per-rank additive voices and 'living wind' pressure/tremulant modeling
+**Living pipes** · Blend organ stops and draw their harmonics.
+
+![Atlas 105 Living pipes CLAP editor with Foot, Flute, Mixture and Tremulant controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [alessonqueirozdev-hub/Caecilia](https://github.com/alessonqueirozdev-hub/Caecilia) (Apache-2.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Rust pipe organ with per-rank additive voices and 'living wind' pressure/tremulant modeling
 
 ## Download (Linux & macOS CLAP)
 
